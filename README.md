@@ -1,5 +1,13 @@
 # UCAS_PPT
 
+<p align="center">
+  <img src="https://img.shields.io/badge/templates-17-blue" alt="17 templates">
+  <img src="https://img.shields.io/badge/format-pptx-orange" alt="pptx">
+  <a href="https://github.com/Kyushh0521/UCAS_PPT/stargazers"><img src="https://img.shields.io/github/stars/Kyushh0521/UCAS_PPT" alt="Stars"></a>
+</p>
+
+> PowerPoint templates for the University of Chinese Academy of Sciences (UCAS) — 17 decks in fashion, tech, minimal and UCAS-themed styles, in 16:9 and 4:3. Click a template name below to download it directly.
+
 中国科学院大学（University of Chinese Academy of Sciences，UCAS）PPT 模板合集。
 
 本仓库收录了 17 份 `.pptx` 模板，涵盖时尚风、科技风、简约风以及国科大主题等多种风格，并提供 16:9、4:3 等不同画幅，可用于课程汇报、学术答辩、工作总结、活动介绍等场景。
@@ -10,43 +18,43 @@
 
 | 模板 | 画幅 |
 | --- | --- |
-| 【时尚风】国科大夕阳 | — |
-| 【时尚风】国科大夜景 16：9 | 16:9 |
-| 【时尚风】国科大夜景 4：3 | 4:3 |
-| 【时尚风】国科大金秋 16：9 | 16:9 |
-| 【时尚风】国科大金秋 4：3 | 4:3 |
+| [【时尚风】国科大夕阳](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E6%97%B6%E5%B0%9A%E9%A3%8E%E3%80%91%E5%9B%BD%E7%A7%91%E5%A4%A7%E5%A4%95%E9%98%B3.pptx) | — |
+| [【时尚风】国科大夜景 16：9](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E6%97%B6%E5%B0%9A%E9%A3%8E%E3%80%91%E5%9B%BD%E7%A7%91%E5%A4%A7%E5%A4%9C%E6%99%AF%2016%EF%BC%9A9.pptx) | 16:9 |
+| [【时尚风】国科大夜景 4：3](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E6%97%B6%E5%B0%9A%E9%A3%8E%E3%80%91%E5%9B%BD%E7%A7%91%E5%A4%A7%E5%A4%9C%E6%99%AF%204%EF%BC%9A3.pptx) | 4:3 |
+| [【时尚风】国科大金秋 16：9](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E6%97%B6%E5%B0%9A%E9%A3%8E%E3%80%91%E5%9B%BD%E7%A7%91%E5%A4%A7%E9%87%91%E7%A7%8B%2016%EF%BC%9A9.pptx) | 16:9 |
+| [【时尚风】国科大金秋 4：3](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E6%97%B6%E5%B0%9A%E9%A3%8E%E3%80%91%E5%9B%BD%E7%A7%91%E5%A4%A7%E9%87%91%E7%A7%8B%204%EF%BC%9A3.pptx) | 4:3 |
 
 ### 科技风
 
 | 模板 | 画幅 |
 | --- | --- |
-| 【科技风】极简蓝色答辩 16：9横 | 16:9 |
-| 【科技风】极简蓝色答辩 16：9竖 | 16:9（竖版） |
-| 【科技风】极简蓝色答辩 4：3 | 4:3 |
-| 【科技风】蓝色答辩 | — |
+| [【科技风】极简蓝色答辩 16：9横](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%A7%91%E6%8A%80%E9%A3%8E%E3%80%91%E6%9E%81%E7%AE%80%E8%93%9D%E8%89%B2%E7%AD%94%E8%BE%A9%2016%EF%BC%9A9%E6%A8%AA.pptx) | 16:9 |
+| [【科技风】极简蓝色答辩 16：9竖](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%A7%91%E6%8A%80%E9%A3%8E%E3%80%91%E6%9E%81%E7%AE%80%E8%93%9D%E8%89%B2%E7%AD%94%E8%BE%A9%2016%EF%BC%9A9%E7%AB%96.pptx) | 16:9（竖版） |
+| [【科技风】极简蓝色答辩 4：3](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%A7%91%E6%8A%80%E9%A3%8E%E3%80%91%E6%9E%81%E7%AE%80%E8%93%9D%E8%89%B2%E7%AD%94%E8%BE%A9%204%EF%BC%9A3.pptx) | 4:3 |
+| [【科技风】蓝色答辩](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%A7%91%E6%8A%80%E9%A3%8E%E3%80%91%E8%93%9D%E8%89%B2%E7%AD%94%E8%BE%A9.pptx) | — |
 
 ### 简约风
 
 | 模板 | 适用场景 |
 | --- | --- |
-| 【简约风】红色政务风 | 党政、政务类汇报 |
-| 【简约风】绿色青春风 | 校园活动、青春主题分享 |
-| 【简约风】蓝色学术风 | 学术汇报、课程展示 |
+| [【简约风】红色政务风](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%AE%80%E7%BA%A6%E9%A3%8E%E3%80%91%E7%BA%A2%E8%89%B2%E6%94%BF%E5%8A%A1%E9%A3%8E.pptx) | 党政、政务类汇报 |
+| [【简约风】绿色青春风](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%AE%80%E7%BA%A6%E9%A3%8E%E3%80%91%E7%BB%BF%E8%89%B2%E9%9D%92%E6%98%A5%E9%A3%8E.pptx) | 校园活动、青春主题分享 |
+| [【简约风】蓝色学术风](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E3%80%90%E7%AE%80%E7%BA%A6%E9%A3%8E%E3%80%91%E8%93%9D%E8%89%B2%E5%AD%A6%E6%9C%AF%E9%A3%8E.pptx) | 学术汇报、课程展示 |
 
 ### 国科大主题
 
 | 模板 | 画幅 |
 | --- | --- |
-| 国科大校庆版PPT模板（16：9） | 16:9 |
-| 国科大经典版PPT模板（16：9） | 16:9 |
-| 国科大青春版PPT模板（16：9） | 16:9 |
+| [国科大校庆版PPT模板（16：9）](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E5%9B%BD%E7%A7%91%E5%A4%A7%E6%A0%A1%E5%BA%86%E7%89%88PPT%E6%A8%A1%E6%9D%BF%EF%BC%8816%EF%BC%9A9%EF%BC%89.pptx) | 16:9 |
+| [国科大经典版PPT模板（16：9）](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E5%9B%BD%E7%A7%91%E5%A4%A7%E7%BB%8F%E5%85%B8%E7%89%88PPT%E6%A8%A1%E6%9D%BF%EF%BC%8816%EF%BC%9A9%EF%BC%89.pptx) | 16:9 |
+| [国科大青春版PPT模板（16：9）](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E5%9B%BD%E7%A7%91%E5%A4%A7%E9%9D%92%E6%98%A5%E7%89%88PPT%E6%A8%A1%E6%9D%BF%EF%BC%8816%EF%BC%9A9%EF%BC%89.pptx) | 16:9 |
 
 ### 其他
 
 | 模板 | 说明 |
 | --- | --- |
-| 学术色块导航栏 | 带色块导航栏的学术风模板 |
-| 果壳蓝多图 | 适合图片较多的汇报 |
+| [学术色块导航栏](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E5%AD%A6%E6%9C%AF%E8%89%B2%E5%9D%97%E5%AF%BC%E8%88%AA%E6%A0%8F.pptx) | 带色块导航栏的学术风模板 |
+| [果壳蓝多图](https://github.com/Kyushh0521/UCAS_PPT/raw/main/%E6%9E%9C%E5%A3%B3%E8%93%9D%E5%A4%9A%E5%9B%BE.pptx) | 适合图片较多的汇报 |
 
 ## 使用方法
 
